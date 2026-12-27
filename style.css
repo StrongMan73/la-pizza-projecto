@@ -1,0 +1,267 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: arial, sans-serif;
+    background-color: #fff;
+    color: #333;
+}
+.cabecalho img{
+    display: block;
+    width: 100%;
+    height: auto;
+    
+}
+.mais-vendidas{
+    position: relative;
+    overflow: hidden;
+    background-color: #fffdf7;
+    padding: 45px 8%;
+    min-height: 450px;
+}
+.fundo-pizzas{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    z-index: 0;
+}
+.conteudo-pizza{
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    max-width: 1000px;
+    margin: auto;
+}
+.conteudo-pizza h2{
+    text-align: center;
+    font-size: 22px;
+    margin-bottom: 60px;
+    color: #222;
+}
+.container-pizzas{
+    display: grid;
+    grid-template-columns: repeat(4, 200px);
+    gap: 25px;
+    align-items: start;
+    justify-content: center;
+}
+.pizza{
+    background-color: #fff;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0,1);
+    text-align: center;
+    position: relative;
+    min-height: 240px;
+    padding: 65px 15px 18px;
+    text-align: center;
+}
+.pizza img{
+    width: 75px;
+    height: 75px;
+    border-radius: 50%;
+    object-fit: cover;
+    position: absolute;
+    top: -36px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+.pizza h3{
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+.pizza p{
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+.pizza span{
+    display: block;
+    font-size: 19px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+.pizza button{
+    display: block;
+    margin: 0 auto;
+    padding: 8px 14px;
+    border: none;
+    border-radius: 20px;
+    background-color: yellow;
+    color: black;
+    font-size: 10px;
+    cursor: pointer;
+}
+.pizza .favoritar{
+    position: absolute;
+    top: -15px;
+    right: 12px;
+    width: 25px;
+    height: 25px;
+    padding: 0;
+    margin: 0;
+    background-color: #fff5f5;
+    color: #ff5555;
+    border: 2px solid #ff7777;
+    border-radius: 6px;
+    font-size: 12px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.sobre{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap:5px;
+    padding: 60px 8%;
+}
+.imagem-sobre{
+    flex: 1;
+    margin-left: 95px;
+}
+.texto-sobre{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    max-width: 400px;
+}
+.texto-sobre h2{
+    font-size: 22px;
+    margin-bottom: 18px;
+    color: #333;
+}
+.texto-sobre p{
+    font-size: 14px;
+    line-height: 1,5;
+    margin-bottom: 18px;
+    color: #555;
+    text-align: left;
+}
+.texto-sobre button{
+    padding: 8px 22px;
+    border: none;
+    border-radius: 20px;
+    background-color: yellow;
+    font-size: 10px;
+    cursor: pointer;
+}
+.imagem-sobre img{
+    width: 90%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 5px;
+    display: block;
+}
+.cor-i{
+    color: yellow;
+}
+.cor-z{
+    color: red;
+}
+.cor-zz{
+    color: green;
+}
+@media (max-width: 768px){
+    .mais-vendidas {
+        padding: 40px 5%;
+    }
+
+    .conteudo-pizza {
+        max-width: 100%;
+    }
+
+    .container-pizzas {
+        grid-template-columns: repeat(2, minmax(0, 200px));
+        gap: 50px 25px;
+    }
+
+    .pizza {
+        width: 100%;
+    }
+ .sobre {
+        padding: 40px 5%;
+        gap: 30px;
+    }
+
+    .imagem-sobre {
+        margin-left: 0;
+    }
+
+    .imagem-sobre img {
+        width: 100%;
+        height: 300px;
+    }
+
+    .texto-sobre {
+        max-width: 100%;
+    }
+}
+@media (max-width: 480px){
+    .mais-vendidas {
+        padding: 40px 5%;
+    }
+
+    .conteudo-pizza h2 {
+        font-size: 20px;
+        margin-bottom: 50px;
+    }
+
+    .container-pizzas {
+        grid-template-columns: 1fr;
+        gap: 50px;
+    }
+
+    .pizza {
+        width: 100%;
+        max-width: 320px;
+        margin: 0 auto;
+    }
+
+    .pizza h3 {
+        font-size: 16px;
+    }
+
+    .pizza p {
+        font-size: 13px;
+    }
+
+    .pizza span {
+        font-size: 17px;
+    }
+     .sobre {
+        flex-direction: column;
+        padding: 40px 5%;
+        gap: 25px;
+    }
+
+    .imagem-sobre {
+        width: 100%;
+    }
+
+    .imagem-sobre img {
+        width: 100%;
+        height: 250px;
+    }
+
+    .texto-sobre {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .texto-sobre h2 {
+        font-size: 20px;
+    }
+
+    .texto-sobre p {
+        font-size: 13px;
+        line-height: 1.5;
+    }
+}
